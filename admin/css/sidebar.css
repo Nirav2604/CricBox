@@ -1,0 +1,157 @@
+/* Admin Sidebar */
+.admin-sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: #1a1a1a;
+    color: var(--light);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+/* Logo Section */
+.admin-logo {
+    padding: 15px;
+    text-align: center;
+    background-color: #1a1a1a;
+    margin-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-logo {
+    width: 120px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+/* Sidebar Navigation */
+.sidebar-nav {
+    padding: 10px 0;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li {
+    margin: 3px 10px;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.sidebar-nav a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-nav a.active {
+    background: var(--primary);
+}
+
+/* Simplified icon styles */
+.sidebar-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+}
+
+/* Separator Line */
+.nav-separator {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 8px 15px;
+}
+
+/* Logout Item */
+.logout-item {
+    margin-top: 15px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+.logout-item a {
+    color: var(--danger) !important;
+}
+
+.logout-item a:hover {
+    background: rgba(255, 23, 68, 0.1) !important;
+}
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+    display: none;
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1001;
+    background: var(--light);
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+}
+
+.mobile-menu-toggle i {
+    font-size: 20px;
+    color: var(--dark);
+}
+
+/* Scrollbar Styling */
+.admin-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.admin-sidebar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+/* Admin Content Margin */
+.admin-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .admin-sidebar {
+        width: 220px;
+    }
+    
+    .admin-content {
+        margin-left: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-sidebar {
+        transform: translateX(-100%);
+    }
+    
+    .admin-sidebar.active {
+        transform: translateX(0);
+    }
+    
+    .mobile-menu-toggle {
+        display: block;
+    }
+    
+    .admin-content {
+        margin-left: 0;
+    }
+}

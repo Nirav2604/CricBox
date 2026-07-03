@@ -1,0 +1,540 @@
+/* Box management specific styles */
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.button-container form {
+    margin: 0;
+    padding: 0;
+}
+
+/* Edit and Delete Buttons */
+#boxedit, #boxdel {
+    width: 5rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 1rem;
+}
+
+#boxedit:hover, #boxdel:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+#boxedit:active, #boxdel:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+/* Add Button */
+#addb {
+    width: 10rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+
+#addb:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+#addb:active {
+    box-shadow: 0 0 0 0 black;
+    transform: translateY(2px);
+}
+
+/* Box Image */
+.box-image {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Messages */
+.success-message {
+    background-color: #e6f9e6;
+    color: #4CAF50;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.error-message {
+    background-color: #ffe6e6;
+    color: #ff4d4d;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ff4d4d;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Search */
+.search-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.search-input {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    width: 300px;
+    font-size: 14px;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Box Row */
+.box-row.hidden {
+    display: none;
+}
+
+/* Action Buttons */
+.btn-view, .btn-cancel, .btn-images {
+    width: 80px;
+    height: 30px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-weight: normal;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.btn-cancel {
+    background-color: #dc3545;
+}
+
+.btn-view:hover, .btn-cancel:hover, .btn-images:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-view:active, .btn-cancel:active, .btn-images:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+/* Box Table Styles */
+.boxes-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin-top: 20px;
+}
+
+.boxes-table th,
+.boxes-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.boxes-table th {
+    background: #f8f9fa;
+    font-weight: 500;
+    color: #666;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Form Groups for Box Forms */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.1);
+}
+
+/* Box Details Section */
+.box-details {
+    display: none;
+    padding: 20px;
+    background: #f8f9fa;
+}
+
+.box-details.active {
+    display: table-cell;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 20px;
+}
+
+.box-image-large {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Header Info */
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.total-count {
+    color: #666;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Add Box Button */
+.add-box-btn {
+    width: 12rem;
+    background: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.add-box-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+/* Alert Messages */
+.alert {
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+.alert-error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+}
+
+/* Box Form Styles */
+.form-group textarea {
+    width: 100%;
+    height: 100px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input[type="file"] {
+    font-size: 14px;
+}
+
+.form-group small {
+    color: #666;
+    font-size: 12px;
+}
+
+/* Modal Title */
+.modal h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Modal Content Width */
+.modal-content {
+    max-width: 600px;
+    width: 50%;
+    margin: 5% auto;
+}
+
+/* Update Button */
+.btn-primary {
+    width: 12rem;
+    font-size: 14px;
+    padding: 8px 20px;
+}
+
+/* Box Status Badges */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-active {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-inactive {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Box Price Display */
+.price-display {
+    font-weight: 500;
+    color: #2e7d32;
+}
+
+/* Box Size Display */
+.size-display {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* See More Button Style */
+.see-more-btn {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    color: #495057;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 6px 12px;
+    transition: all 0.2s ease;
+}
+
+.see-more-btn:hover {
+    background: #e9ecef;
+    text-decoration: none;
+}
+
+/* Add Size Form Buttons */
+.button-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-primary, .btn-cancel {
+    width: 10.5rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-cancel {
+    background-color: #f44336;
+    color: white;
+}
+
+.btn-primary:hover, .btn-cancel:hover {
+    background-color: white;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-primary:active, .btn-cancel:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+/* Add Size Button (Plus icon button) */
+.btn-add-size {
+    width: auto;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.btn-add-size:hover {
+    background-color: white;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-add-size i {
+    font-size: 12px;
+}
+
+/* Header and Search Styles */
+h1 {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.action-container {
+    margin: 20px 0;
+    clear: both;
+} 

@@ -1,0 +1,291 @@
+/* Venue management specific styles will go here */ 
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+/* Button Styles */
+#venuedel {
+    width: 5rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 1rem;
+}
+
+#venuedel:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+#venuedel:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+.venueedit {
+    width: 8rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.venueedit:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.venueedit:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+.addb {
+    width: 10rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    margin-left: 1rem;
+}
+
+.addb:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.addb:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+.success-message {
+    background-color: #e6f9e6;
+    color: #4CAF50;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.venue-image {
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Venue Actions */
+.venue-actions {
+    padding: 10px 15px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-edit, .btn-delete {
+    width: 80px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.btn-edit:hover, .btn-delete:hover {
+    background-color: transparent;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-edit:active, .btn-delete:active {
+    box-shadow: 0 0 0 0 black;
+}
+
+.button-container {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Action Container */
+.action-container {
+    margin: 20px 0;
+}
+
+.btn-primary {
+    width: 5.6rem;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 15px;
+    width: auto;  /* Override the fixed width for "Add New Venue" text */
+}
+
+.btn-primary:hover {
+    background-color: white;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-primary i {
+    font-size: 10px;
+}
+
+/* Venue Details */
+.venue-details {
+    display: none;
+    padding: 20px;
+    background: #ffffff;
+    border-top: 1px solid #eaeaea;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.venue-details.active {
+    display: table-cell;
+}
+
+.details-grid {
+    display: flex;
+    gap: 30px;
+    align-items: start;
+}
+
+.detail-item {
+    flex: 1;
+}
+
+.detail-item:first-child {
+    flex: 0 0 250px;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.venue-image-large {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.see-more-btn {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    color: #495057;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 6px 12px;
+    transition: all 0.2s ease;
+}
+
+.see-more-btn:hover {
+    background: #e9ecef;
+    text-decoration: none;
+} 

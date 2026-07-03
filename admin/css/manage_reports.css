@@ -1,0 +1,196 @@
+/* Report page specific styles */
+.admin-header {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.admin-header h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-info p {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Report form styles */
+.report-form-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group select,
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.date-range {
+    display: flex;
+    gap: 20px;
+}
+
+.date-range > div {
+    flex: 1;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Report results styles */
+.report-results {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.report-results h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.report-summary {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th, 
+.admin-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+}
+
+.admin-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .date-range {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    #btn-generate, #btn-export {
+        width: 100%;
+    }
+}
+
+/* Replace the report-btn styles with these button styles from manage_bookings.css */
+.btn-view, .btn-generate {
+    width: auto;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 15px;
+}
+
+.btn-view:hover, .btn-generate:hover {
+    background-color: white;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-view:active, .btn-generate:active {
+    box-shadow: 0 0 0 0 black;
+    transform: translateY(2px);
+}
+
+.btn-download {
+    width: auto;
+    height: 2rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-weight: 500;
+    background-color: #00a2ff;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 15px;
+}
+
+.btn-download:hover {
+    background-color: white;
+    box-shadow: 2px 2px 2px 1px black;
+    color: black;
+}
+
+.btn-download:active {
+    box-shadow: 0 0 0 0 black;
+    transform: translateY(2px);
+}
+
+/* Remove the old button styles */
+.report-btn, .generate-btn, .download-btn {
+    display: none;
+}

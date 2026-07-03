@@ -1,0 +1,227 @@
+/* Dashboard Stats */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: var(--light);
+}
+
+.stat-icon img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+}
+
+/* Card Background Colors */
+.venues { background: linear-gradient(135deg, #4CAF50, #388E3C); }
+.users { background: linear-gradient(135deg, #9C27B0, #7B1FA2); }
+.bookings { background: linear-gradient(135deg, #FF9800, #F57C00); }
+
+.stat-details h3 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.stat-details p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+.dashboard-card {
+    background: var(--light);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 25px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.view-all {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Quick Actions */
+.quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.quick-action-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.quick-action-card:hover {
+    background: var(--primary);
+    color: var(--light);
+    transform: translateY(-3px);
+}
+
+.quick-action-card i {
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Responsive Design for Dashboard */
+@media (max-width: 1200px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Table Styles */
+.table-responsive {
+    overflow-x: auto;
+    margin: 0 -25px;
+    padding: 0 25px;
+}
+
+table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+}
+
+/* Column Widths */
+.recent-bookings table th,
+.recent-bookings table td {
+    padding: 15px 20px;
+    white-space: nowrap;
+}
+
+.recent-bookings table th:first-child,
+.recent-bookings table td:first-child { width: 10%; }
+
+.recent-bookings table th:nth-child(2),
+.recent-bookings table td:nth-child(2) { width: 20%; }
+
+.recent-bookings table th:nth-child(3),
+.recent-bookings table td:nth-child(3) { width: 25%; }
+
+.recent-bookings table th:nth-child(4),
+.recent-bookings table td:nth-child(4),
+.recent-bookings table th:nth-child(5),
+.recent-bookings table td:nth-child(5) { width: 15%; }
+
+.recent-bookings table th:last-child,
+.recent-bookings table td:last-child { width: 15%; }
+
+/* Header Actions Container */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Search Box Styles */
+.search-box {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.search-box input {
+    width: 300px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input::placeholder {
+    color: #999;
+}
+
+.search-box i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    font-size: 14px;
+}
+
+/* Use in HTML: <button class="btn-search"><i class="fas fa-search"></i></button> */ 

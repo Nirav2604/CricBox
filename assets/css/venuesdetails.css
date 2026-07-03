@@ -1,0 +1,364 @@
+:root {
+    --primary: #2c3e50;
+    --primary-dark: #1a252f;
+    --secondary: #3498db;
+    --gray: #666;
+    --light-gray: #f8fafc;
+    --success: #28a745;
+    --danger: #dc3545;
+    --shadow: 0 4px 20px rgba(0,0,0,0.08);
+    --transition: all 0.3s ease;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f5f5f5;
+}
+
+.venue-details-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* 
+Hero Section */
+.venue-hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6));
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    color: white;
+    padding: 120px 20px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+}
+
+.venue-header h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-weight: 700;
+}
+
+.venue-address {
+    font-size: 1.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Availability Checker */
+.availability-checker {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 40px;
+}
+
+.availability-checker h2 {
+    font-size: 1.8em;
+    color: var(--primary);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.availability-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: var(--gray);
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray);
+}
+
+.input-wrapper input,
+.input-wrapper select {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border: 2px solid #eef2f7;
+    border-radius: 12px;
+    font-size: 1rem;
+    background: var(--light-gray);
+}
+
+/* Boxes Section */
+.boxes-section {
+    margin: 40px 0;
+}
+
+.boxes-section h2 {
+    font-size: 1.8em;
+    color: var(--primary);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.boxes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.box-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.box-image {
+    position: relative;
+    height: 200px;
+}
+
+.box-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.box-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.available {
+    background: var(--success);
+    color: white;
+}
+
+.booked {
+    background: var(--danger);
+    color: white;
+}
+
+.box-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.box-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.box-dimensions {
+    color: #666;
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #2c3e50;
+}
+
+.price {
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.per-hour {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.box-description {
+    margin: 15px 0;
+    color: #666;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.box-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-view, .btn-book {
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-view {
+    background: #f8f9fa;
+    color: #2c3e50;
+    border: 2px solid #e9ecef;
+}
+
+.btn-view:hover {
+    background: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.btn-book {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-book:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* About Venue Section */
+.about-venue {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    margin-top: 40px;
+}
+
+.venue-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.venue-image {
+    border-radius: 15px;
+    overflow: hidden;
+    height: 400px;
+}
+
+.venue-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.venue-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: var(--light-gray);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.feature:hover {
+    background: #eef2f7;
+    transform: translateY(-2px);
+}
+
+.feature i {
+    color: var(--secondary);
+    font-size: 1.2em;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .venue-content {
+        grid-template-columns: 1fr;
+    }
+
+    .venue-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .venue-hero {
+        padding: 80px 20px;
+    }
+
+    .venue-header h1 {
+        font-size: 2.5em;
+    }
+
+    .availability-form {
+        grid-template-columns: 1fr;
+    }
+
+    .boxes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .box-card {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .box-actions {
+        grid-template-columns: 1fr;
+    }
+    
+    .box-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
